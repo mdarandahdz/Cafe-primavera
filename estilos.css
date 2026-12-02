@@ -1,40 +1,73 @@
 body{
     font-family:Arial, serif;
-    background-color: #FFF8E7;
+    background-color: #F5E6D3;
     color: #745742;
+    margin: 0%;
 }
 
 header{
-    background-color: #987360;
+    background-color: #6F4E37;
     color: #d6c7a2;
     padding: 15px;
+   
 }
-
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
 h1{
-    font-size: 15px;
+    font-size: 27px;
     color: #f6c5a3;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 #Menu{ 
-    display: grid;
-    grid-template-columns: repeat 1 / -1 !important;
-    gap: 15px !important;
+    display: flex;
+    padding: 20px;
+    margin-bottom: 30px;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
     background-color: #e3b79b;
-    padding:20px !important;
-    margin-bottom: 30px !important;
-    
+}
+#Menu h2{
+    flex-basis: 100%;
+    text-align: center;
+    font-size: 32px;
 }
 .Menu{
-    background-color: #e4c9a4; padding:20px 0;
+    background-color: #e4c9a4; 
     border-radius: 10px;
-    width: 200px;
+    width: 170px;
     text-align: center;
+    box-shadow: 2px 2px 8px #987360;
+     display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px;
+    border: 2px solid #745742;
+
 }
+.Menu img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
 
 #contacto{
     background-color: #c5783d;
-    padding:20px !important;
-    margin-bottom: 30px !important;
+    padding:20px ;
+    margin-bottom: 30px ;
 }
 
 a{ 
@@ -53,4 +86,34 @@ a:hover{
 #Inicio{
     background-color: #c58346ee;
     padding: 20px;
+    text-align: center;
+}
+
+footer{
+    background-color: #987360;
+    color: white;
+    padding: 10px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 15px;
+}
+
+.logo-footer{
+    width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 798px){
+
+    
+    #Menu{
+        flex-direction: column;
+        align-items: center;
+    }
+    .Menu{
+        width: 100px;
+        max-width: 90%;
+    }
 }
